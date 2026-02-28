@@ -70,3 +70,36 @@ G2 --> H
 G3 --> H
 G4 --> H
 ```
+
+# AI Orchestration Layer (The Brain)
+
+## Routing Engine
+
+- Classifier(intent, skill level, emotion state, submission type)
+- Routes to --> tutor, grader, recommender, remediation
+
+## Prompt Chain Engine
+
+- Structured lesson generation
+- Adaptive quiz pipeline
+- Rubric based grading chain
+
+## Orchestrator - Worker Engine
+
+- AI tutor
+- Curriculum Generator
+- Capstone builder
+- Central agent delegates (Explanation agent, quiz, feedback, skill gap analyzer)
+
+## Evaluator - Optimizer Engine
+
+- Essay grading refinement
+- Feedback safety validation
+- Hallucination reduction
+- Tone control
+
+## Parallelization Engine
+
+- Multi-perspective grading
+- Consensus scoring
+- Robust answer verification
